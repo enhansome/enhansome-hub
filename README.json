@@ -16,10 +16,10 @@
             "language": null,
             "license": null,
             "last_commit": "2026-11-28T14:53:35Z",
-            "open_issues": 10697,
+            "open_issues": 10741,
             "owner": "ruanyf",
             "repo": "weekly",
-            "stars": 108898,
+            "stars": 108943,
             "topics": []
           },
           "first_seen": "2026-08-28T21:30:50.798Z"
@@ -42,11 +42,11 @@
             "id": 74627617,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-28T18:17:22Z",
-            "open_issues": 162,
+            "last_commit": "2026-11-29T13:39:11Z",
+            "open_issues": 160,
             "owner": "commaai",
             "repo": "openpilot",
-            "stars": 64254,
+            "stars": 64260,
             "topics": [
               "advanced-driver-assistance-systems",
               "driver-assistance-systems",
@@ -71,7 +71,7 @@
             "open_issues": 7,
             "owner": "spipm",
             "repo": "Depixelization_poc",
-            "stars": 4534,
+            "stars": 4533,
             "topics": []
           },
           "first_seen": "2026-08-28T21:30:50.798Z"
@@ -138,7 +138,7 @@
             "open_issues": 319,
             "owner": "alievk",
             "repo": "avatarify-python",
-            "stars": 16502,
+            "stars": 16500,
             "topics": []
           },
           "first_seen": "2026-08-28T21:30:50.798Z"
@@ -222,7 +222,7 @@
             "open_issues": 119,
             "owner": "bloc97",
             "repo": "Anime4K",
-            "stars": 21685,
+            "stars": 21699,
             "topics": [
               "anime",
               "anime-upscaling",
@@ -283,7 +283,7 @@
             "open_issues": 7,
             "owner": "ByronHsu",
             "repo": "Never-Blink",
-            "stars": 901,
+            "stars": 902,
             "topics": [
               "blink",
               "flask",
@@ -393,7 +393,7 @@
             "open_issues": 65,
             "owner": "wangshub",
             "repo": "Douyin-Bot",
-            "stars": 9654,
+            "stars": 9652,
             "topics": []
           },
           "first_seen": "2026-08-28T21:30:50.798Z"
@@ -414,7 +414,7 @@
             "open_issues": 35,
             "owner": "sallar",
             "repo": "github-contributions-chart",
-            "stars": 5618,
+            "stars": 5617,
             "topics": [
               "contributions",
               "contributions-chart",
@@ -440,7 +440,7 @@
             "open_issues": 24,
             "owner": "shobrook",
             "repo": "rebound",
-            "stars": 4107,
+            "stars": 4106,
             "topics": [
               "command-line-interface",
               "command-line-tool",
@@ -554,10 +554,10 @@
             "language": null,
             "license": "AGPL-3.0",
             "last_commit": "2024-08-06T12:31:36Z",
-            "open_issues": 40,
+            "open_issues": 41,
             "owner": "GorvGoyl",
             "repo": "Clone-Wars",
-            "stars": 37341,
+            "stars": 37345,
             "topics": [
               "airbnb",
               "clone",
@@ -584,11 +584,11 @@
             "id": 337010561,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T16:09:10Z",
+            "last_commit": "2026-11-29T16:09:36Z",
             "open_issues": 4,
             "owner": "niumoo",
             "repo": "bing-wallpaper",
-            "stars": 3873,
+            "stars": 3877,
             "topics": [
               "bing",
               "bing-image",
@@ -670,10 +670,10 @@
             "language": "Markdown",
             "license": null,
             "last_commit": "2026-11-19T05:32:02Z",
-            "open_issues": 647,
+            "open_issues": 649,
             "owner": "codecrafters-io",
             "repo": "build-your-own-x",
-            "stars": 566163,
+            "stars": 566382,
             "topics": [
               "awesome-list",
               "free",
@@ -697,11 +697,11 @@
             "id": 114829503,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-11-28T17:31:07Z",
-            "open_issues": 30,
+            "last_commit": "2026-11-29T19:10:15Z",
+            "open_issues": 33,
             "owner": "umputun",
             "repo": "remark42",
-            "stars": 5654,
+            "stars": 5656,
             "topics": [
               "comment-system",
               "commenting",
@@ -726,11 +726,11 @@
             "id": 90356372,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-27T13:45:42Z",
-            "open_issues": 155,
+            "last_commit": "2026-11-29T05:58:07Z",
+            "open_issues": 153,
             "owner": "ArchiveBox",
             "repo": "ArchiveBox",
-            "stars": 29116,
+            "stars": 29123,
             "topics": [
               "archivebox",
               "backups",
@@ -843,10 +843,10 @@
             "language": "JavaScript",
             "license": "GPL-3.0",
             "last_commit": "2024-01-19T23:28:10Z",
-            "open_issues": 2313,
+            "open_issues": 2314,
             "owner": "headllines",
             "repo": "hackernews-daily",
-            "stars": 694,
+            "stars": 695,
             "topics": [
               "hackernews",
               "headline-collectors",
@@ -889,10 +889,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-13T00:06:56Z",
-            "open_issues": 543,
+            "open_issues": 544,
             "owner": "JaidedAI",
             "repo": "EasyOCR",
-            "stars": 30179,
+            "stars": 30183,
             "topics": [
               "cnn",
               "crnn",
@@ -955,11 +955,11 @@
             "id": 82238168,
             "language": "PHP",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-28T19:04:33Z",
-            "open_issues": 352,
+            "last_commit": "2026-11-29T18:16:52Z",
+            "open_issues": 353,
             "owner": "monicahq",
             "repo": "monica",
-            "stars": 25853,
+            "stars": 25862,
             "topics": [
               "crm",
               "family",
@@ -1043,10 +1043,10 @@
             "language": null,
             "license": null,
             "last_commit": "2026-11-28T14:53:35Z",
-            "open_issues": 10697,
+            "open_issues": 10741,
             "owner": "ruanyf",
             "repo": "weekly",
-            "stars": 108898,
+            "stars": 108943,
             "topics": []
           },
           "first_seen": "2026-08-28T21:30:50.798Z"
@@ -1067,7 +1067,7 @@
             "open_issues": 43,
             "owner": "rough-stuff",
             "repo": "rough",
-            "stars": 21513,
+            "stars": 21520,
             "topics": [
               "canvas",
               "draw",
@@ -1095,7 +1095,7 @@
             "open_issues": 4,
             "owner": "tebelorg",
             "repo": "RPA-Python",
-            "stars": 5501,
+            "stars": 5503,
             "topics": [
               "cross-platform",
               "opencv",
@@ -1124,7 +1124,7 @@
             "open_issues": 382,
             "owner": "soimort",
             "repo": "you-get",
-            "stars": 56850,
+            "stars": 56851,
             "topics": []
           },
           "first_seen": "2026-08-28T21:30:50.798Z"
@@ -1186,11 +1186,11 @@
             "id": 776621,
             "language": "C++",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T10:22:18Z",
-            "open_issues": 63,
+            "last_commit": "2026-11-29T02:06:13Z",
+            "open_issues": 56,
             "owner": "BYVoid",
             "repo": "OpenCC",
-            "stars": 10130,
+            "stars": 10133,
             "topics": [
               "chinese",
               "chinese-conversion",
@@ -1297,7 +1297,7 @@
             "open_issues": 17,
             "owner": "TachibanaYoshino",
             "repo": "AnimeGAN",
-            "stars": 4612,
+            "stars": 4613,
             "topics": [
               "anime-images",
               "animegan",
@@ -1358,7 +1358,7 @@
             "open_issues": 19,
             "owner": "tholman",
             "repo": "elevator.js",
-            "stars": 6634,
+            "stars": 6633,
             "topics": []
           },
           "first_seen": "2026-08-28T21:30:50.798Z"
@@ -1482,7 +1482,7 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2026-11-27T21:23:01Z",
-            "open_issues": 0,
+            "open_issues": 1,
             "owner": "jimp-dev",
             "repo": "jimp",
             "stars": 14708,
@@ -1595,10 +1595,10 @@
             "language": "TypeScript",
             "license": "MIT",
             "last_commit": "2026-07-05T22:31:39Z",
-            "open_issues": 10,
+            "open_issues": 16,
             "owner": "arwes",
             "repo": "arwes",
-            "stars": 7578,
+            "stars": 7580,
             "topics": [
               "arwes",
               "cyberprep",
@@ -1628,11 +1628,11 @@
             "id": 83434501,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-22T01:37:42Z",
-            "open_issues": 10,
+            "last_commit": "2026-11-29T01:38:10Z",
+            "open_issues": 9,
             "owner": "retejs",
             "repo": "rete",
-            "stars": 12325,
+            "stars": 12326,
             "topics": [
               "dataflow-programming",
               "flow-based-programming",
@@ -1660,7 +1660,7 @@
             "open_issues": 5,
             "owner": "transitive-bullshit",
             "repo": "react-particle-effect-button",
-            "stars": 1502,
+            "stars": 1503,
             "topics": [
               "button",
               "canvas",
@@ -1713,10 +1713,10 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2026-07-26T02:43:08Z",
-            "open_issues": 444,
+            "open_issues": 445,
             "owner": "trekhleb",
             "repo": "javascript-algorithms",
-            "stars": 196767,
+            "stars": 196770,
             "topics": [
               "algorithm",
               "algorithms",
@@ -1774,7 +1774,7 @@
             "open_issues": 1,
             "owner": "AllThingsSmitty",
             "repo": "css-protips",
-            "stars": 30308,
+            "stars": 30309,
             "topics": [
               "accessibility",
               "awesome-list",
@@ -1914,11 +1914,11 @@
             "id": 684382,
             "language": "TypeScript",
             "license": "LGPL-3.0",
-            "last_commit": "2026-11-28T08:20:24Z",
-            "open_issues": 927,
+            "last_commit": "2026-11-29T13:31:32Z",
+            "open_issues": 924,
             "owner": "bigbluebutton",
             "repo": "bigbluebutton",
-            "stars": 9294,
+            "stars": 9295,
             "topics": [
               "bigbluebutton",
               "collaboration",
@@ -1946,7 +1946,7 @@
             "open_issues": 98,
             "owner": "thedevs-network",
             "repo": "kutt",
-            "stars": 11223,
+            "stars": 11227,
             "topics": [
               "link-shortener",
               "shorten-urls",
@@ -1994,7 +1994,7 @@
             "open_issues": 67,
             "owner": "naptha",
             "repo": "tesseract.js",
-            "stars": 38868,
+            "stars": 38869,
             "topics": [
               "deep-learning",
               "javascript",
@@ -2018,10 +2018,10 @@
             "language": null,
             "license": null,
             "last_commit": "2026-11-28T14:53:35Z",
-            "open_issues": 10697,
+            "open_issues": 10741,
             "owner": "ruanyf",
             "repo": "weekly",
-            "stars": 108898,
+            "stars": 108943,
             "topics": []
           },
           "first_seen": "2026-08-28T21:30:50.798Z"
@@ -2130,7 +2130,7 @@
             "open_issues": 9,
             "owner": "talkgo",
             "repo": "night",
-            "stars": 12273,
+            "stars": 12275,
             "topics": [
               "bilibili",
               "bilibili-live",
@@ -2167,11 +2167,11 @@
             "id": 130464961,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T07:35:47Z",
-            "open_issues": 563,
+            "last_commit": "2026-11-29T17:17:03Z",
+            "open_issues": 564,
             "owner": "sharkdp",
             "repo": "bat",
-            "stars": 61527,
+            "stars": 61611,
             "topics": [
               "cli",
               "command-line",
@@ -2282,7 +2282,7 @@
             "open_issues": 28,
             "owner": "ashnkumar",
             "repo": "sketch-code",
-            "stars": 5141,
+            "stars": 5140,
             "topics": [
               "augmentation",
               "deep-learning",
@@ -2311,7 +2311,7 @@
             "open_issues": 59,
             "owner": "junyanz",
             "repo": "CycleGAN",
-            "stars": 12882,
+            "stars": 12881,
             "topics": [
               "computer-graphics",
               "computer-vision",
@@ -2344,7 +2344,7 @@
             "open_issues": 1,
             "owner": "jantic",
             "repo": "DeOldify",
-            "stars": 18441,
+            "stars": 18442,
             "topics": []
           },
           "first_seen": "2026-08-28T21:30:50.798Z"
@@ -2391,7 +2391,7 @@
             "open_issues": 7,
             "owner": "astorfi",
             "repo": "lip-reading-deeplearning",
-            "stars": 1906,
+            "stars": 1907,
             "topics": [
               "3d-convolutional-network",
               "computer-vision",
@@ -2418,7 +2418,7 @@
             "open_issues": 38,
             "owner": "vipstone",
             "repo": "faceai",
-            "stars": 11103,
+            "stars": 11102,
             "topics": [
               "dlib",
               "keras",
@@ -2509,7 +2509,7 @@
             "open_issues": 139,
             "owner": "goldbergyoni",
             "repo": "nodebestpractices",
-            "stars": 105777,
+            "stars": 105787,
             "topics": [
               "best-practices",
               "es6",
@@ -2549,7 +2549,7 @@
             "open_issues": 722,
             "owner": "jackfrued",
             "repo": "Python-100-Days",
-            "stars": 188040,
+            "stars": 188056,
             "topics": []
           },
           "first_seen": "2026-08-28T21:30:50.798Z"
@@ -2650,7 +2650,7 @@
             "open_issues": 0,
             "owner": "github",
             "repo": "gov-takedowns",
-            "stars": 3192,
+            "stars": 3193,
             "topics": []
           },
           "first_seen": "2026-08-28T21:30:50.798Z"
@@ -2700,7 +2700,7 @@
             "open_issues": 3,
             "owner": "google",
             "repo": "google-ctf",
-            "stars": 5062,
+            "stars": 5063,
             "topics": [
               "ctf",
               "ctf-challenges",
@@ -2739,7 +2739,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T19:05:54.633Z",
+    "last_updated": "2026-11-29T19:31:16.185Z",
     "original_repository_info": {
       "archived": false,
       "description": "好用的工具、资源收集库， 好记性不如破键盘",
