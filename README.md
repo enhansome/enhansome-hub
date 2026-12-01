@@ -1,6 +1,6 @@
 # Awesome 好用的工具/资源聚合仓库 with stars
 
-* 非常感谢阮一峰老师的[科技爱好者周刊](https://github.com/ruanyf/weekly) ⭐ 108,943 | 🐛 10,741 | 📅 2026-11-28提供的分享
+* 非常感谢阮一峰老师的[科技爱好者周刊](https://github.com/ruanyf/weekly) ⭐ 109,016 | 🐛 10,776 | 📅 2026-11-28提供的分享
 * 本仓库专门用来收集好用的工具/资源
 * 推荐好用的工具/资源，请[提交 Issue](https://github.com/yuniorzen/hub/issues)
 * 喜欢视频化信息的朋友，可关注视频号：敲代码的人，每周一期精分享！
@@ -77,7 +77,7 @@ Google Earth 提供的卫星照片时间线功能，可以查看同一个地点�
 ![](https://www.wangbase.com/blogimg/asset/202101/bg2021013105.jpg)\
 这个网站提供 1958 - 2016 每年美国最流行的五首歌曲，可以在线试听片段，了解美国大众音乐口味的变化。
 
-[openpilot](https://github.com/commaai/openpilot) ⭐ 64,260 | 🐛 160 | 🌐 Python | 📅 2026-11-29\
+[openpilot](https://github.com/commaai/openpilot) ⭐ 64,272 | 🐛 164 | 🌐 Python | 📅 2026-12-01\
 ![](https://www.wangbase.com/blogimg/asset/202101/bg2021012214.jpg)\
 一个开源的辅助驾驶系统，可以自动车道居中和自适应巡航控制，已经支持85种车型。
 
@@ -127,11 +127,11 @@ Google Earth 提供的卫星照片时间线功能，可以查看同一个地点�
 [换脸视频生成服务](https://myvoiceyourface.com/)\
 一个在线服务，用户可以上传一张照片和一段视频，网站会将照片里的人脸，替换视频里面的人脸。
 
-[pose-animator](https://github.com/yemount/pose-animator) ⭐ 8,853 | 🐛 51 | 🌐 JavaScript | 📅 2024-05-20\
+[pose-animator](https://github.com/yemount/pose-animator) ⭐ 8,852 | 🐛 51 | 🌐 JavaScript | 📅 2024-05-20\
 ![](https://www.wangbase.com/blogimg/asset/202005/bg2020052108.jpg)\
 一个浏览器 JS 库，通过摄像头，实时捕捉用户的动作，生成 2D 动画。
 
-[avatarify](https://github.com/alievk/avatarify) ⭐ 16,500 | 🐛 319 | 🌐 Python | 📅 2024-08-30\
+[avatarify](https://github.com/alievk/avatarify) ⭐ 16,498 | 🐛 319 | 🌐 Python | 📅 2024-08-30\
 一个开源软件，只需要提供一张头像照片，就可以生成人物开口讲话的视频。
 
 [archive.org](https://archive.org/)\
@@ -188,14 +188,14 @@ Chrome 浏览器插件。每过一段时候，就会弹出一只小鸭子，提�
 [No CS Degree](https://www.nocsdegree.com/)\
 该网站专门采访自学成才的程序员，每个采访对象都会问他们怎么学会编程，怎么找到工作。
 
-[Anime4K](https://github.com/bloc97/Anime4K) ⭐ 21,699 | 🐛 119 | 🌐 Jupyter Notebook | 📅 2024-08-17\
+[Anime4K](https://github.com/bloc97/Anime4K) ⭐ 21,704 | 🐛 119 | 🌐 Jupyter Notebook | 📅 2024-08-17\
 ![](https://www.wangbase.com/blogimg/asset/201908/bg2019081503.jpg)\
 实时提升卡通动画的分辨率，使其成为高清动画的工具。
 
 [996.Blockchain](https://github.com/996BC/996.Blockchain) ⚠️ Archived\
 一个区块链项目，专门用于保存加班记录，用户可以把自己的加班记录存到区块链。
 
-[Never-Blink](https://github.com/ByronHsu/Never-Blink) ⭐ 902 | 🐛 7 | 🌐 JavaScript | 📅 2022-11-22\
+[Never-Blink](https://github.com/ByronHsu/Never-Blink) ⭐ 901 | 🐛 7 | 🌐 JavaScript | 📅 2022-11-22\
 ![](https://www.wangbase.com/blogimg/asset/201906/bg2019061309.jpg)\
 一个开源游戏，浏览器随机选择另一个用户，双方通过摄像头出现在网页上，谁先眨眼谁就输。
 
@@ -234,7 +234,7 @@ Chrome 浏览器插件。每过一段时候，就会弹出一只小鸭子，提�
 ![](https://www.wangbase.com/blogimg/asset/201809/bg2018091415.jpg)\
 Windows 2000 通过 WebAssembly，可以在浏览器里运行了。
 
-[chinese-xinhua](https://github.com/pwxcoo/chinese-xinhua) ⭐ 11,806 | 🐛 39 | 🌐 Python | 📅 2023-12-26\
+[chinese-xinhua](https://github.com/pwxcoo/chinese-xinhua) ⭐ 11,807 | 🐛 39 | 🌐 Python | 📅 2023-12-26\
 新华字典数据库和 API，收录 14032 条歇后语，16142 个汉字，264434 个词语，31648 个成语。
 
 [cartoonify](https://github.com/danmacnish/cartoonify) ⭐ 2,050 | 🐛 28 | 🌐 Python | 📅 2022-12-07\
@@ -253,18 +253,18 @@ Windows 2000 通过 WebAssembly，可以在浏览器里运行了。
 ![](https://www.wangbase.com/blogimg/asset/201806/bg2018062220.jpg)\
 Gource 是一个很好玩的可视化工具，可以将代码仓库的历史变成视频，支持 Git 和 SVN 等多种格式。只要在仓库目录执行 gource 命令，就能看到提交历史的视频。
 
-[如何在抖音上找到漂亮小姐姐？](https://github.com/wangshub/Douyin-Bot) ⭐ 9,652 | 🐛 65 | 🌐 Python | 📅 2023-10-03\
+[如何在抖音上找到漂亮小姐姐？](https://github.com/wangshub/Douyin-Bot) ⭐ 9,653 | 🐛 65 | 🌐 Python | 📅 2023-10-03\
 作者用 Python + ADB 做的 Bot。它会自动打开 APP 对视频截图，然后请求腾讯的 [人脸识别 API](http://ai.qq.com/)，当颜值大于门限值 `BEAUTY_THRESHOLD`时，点赞并关注，接着翻到下一页，重复进行该过程用来收集漂亮的小姐姐。
 
 [github-contributions-chart](https://github.com/sallar/github-contributions-chart) ⭐ 5,617 | 🐛 35 | 🌐 JavaScript | 📅 2026-10-30（[Demo](https://github-contributions.now.sh/)）\
 GitHub 用户主页有一张图，每一天就是一个小格子。你只要在这一天提交了代码，这个格子就是绿色。但是，这张图只显示过去的一年，即365个格子。\
 这个工具可以生成从你加入 GitHub 那天起的所有格子。
 
-[rebound](https://github.com/shobrook/rebound) ⭐ 4,106 | 🐛 24 | 🌐 Python | 📅 2022-02-16\
+[rebound](https://github.com/shobrook/rebound) ⭐ 4,105 | 🐛 24 | 🌐 Python | 📅 2022-02-16\
 ![](http://www.ruanyifeng.com/blogimg/asset/2018/bg2018042812.jpg)\
 有人终于把这个工具写出来了，一旦 Python 或 JS 脚本报错，就到 Stack Overflow 取回报错信息的解释。
 
-[Remote Browser](https://github.com/intoli/remote-browser) ⭐ 1,749 | 🐛 8 | 🌐 JavaScript | 📅 2018-07-14\
+[Remote Browser](https://github.com/intoli/remote-browser) ⭐ 1,748 | 🐛 8 | 🌐 JavaScript | 📅 2018-07-14\
 一个浏览器自动化框架，可以用脚本控制已经打开的浏览器。
 
 ## 效率 <a name="good"></a>
@@ -275,7 +275,7 @@ GitHub 用户主页有一张图，每一天就是一个小格子。你只要在�
 [Pitch Deck Hunt](https://www.pitchdeckhunt.com/)\
 创业公司向投资者和用户介绍自己的 PPT，叫做 Pitch Deck。该网站收集了150多家著名公司早期的 Pitch Deck，可以用来当作模板。
 
-[push-bot](https://github.com/tans/push-bot) ⭐ 374 | 🐛 2 | 🌐 JavaScript | 📅 2022-12-06\
+[push-bot](https://github.com/tans/push-bot) ⭐ 373 | 🐛 2 | 🌐 JavaScript | 📅 2022-12-06\
 一个基于 wechaty 的微信推送机器人，可以用脚本向微信推送消息。
 
 [文本生成图表的在线工具](https://xosh.org/text-to-diagram/)\
@@ -294,7 +294,7 @@ GitHub 用户主页有一张图，每一天就是一个小格子。你只要在�
 ![](https://cdn.beekka.com/blogimg/asset/202102/bg2021021402.jpg)\
 这个网站收集了300万张动画片《辛普森一家》的截图，可以按照主题搜索。类似的网站还有 [Futurama 的图片搜索](https://morbotron.com/)。
 
-[Bing Wallpaper](https://github.com/niumoo/bing-wallpaper) ⭐ 3,877 | 🐛 4 | 🌐 Java | 📅 2026-11-29\
+[Bing Wallpaper](https://github.com/niumoo/bing-wallpaper) ⭐ 3,881 | 🐛 4 | 🌐 Java | 📅 2026-11-30\
 ![](https://cdn.beekka.com/blogimg/asset/202103/bg2021030307.jpg)\
 这个项目使用 GitHub Actions，收集 Bing 搜索引擎每天的壁纸，提供下载，
 
@@ -309,14 +309,14 @@ GitHub 用户主页有一张图，每一天就是一个小格子。你只要在�
 ![](https://cdn.beekka.com/blogimg/asset/202102/bg2021021106.jpg)\
 一个实验性浏览器，提供点对点访问。你可以在浏览器里面架设自己的网站，然后让其他人访问它。
 
-[Build your own x](https://github.com/danistefanovic/build-your-own-x) ⭐ 566,382 | 🐛 649 | 🌐 Markdown | 📅 2026-11-19\
+[Build your own x](https://github.com/danistefanovic/build-your-own-x) ⭐ 566,601 | 🐛 649 | 🌐 Markdown | 📅 2026-11-19\
 这个仓库专门收集各种教程，教你如何自己实现各种软件，比如 Web 服务器、BT 下载客户端、Git、数据库等等。
 
-[Remark42](https://github.com/umputun/remark42) ⭐ 5,656 | 🐛 33 | 🌐 Go | 📅 2026-11-29\
+[Remark42](https://github.com/umputun/remark42) ⭐ 5,657 | 🐛 43 | 🌐 Go | 📅 2026-12-01\
 ![](https://www.wangbase.com/blogimg/asset/202102/bg2021020710.jpg)\
 一个开源的、可以自己搭建的网站留言服务。
 
-[ArchiveBox](https://github.com/ArchiveBox/ArchiveBox) ⭐ 29,123 | 🐛 153 | 🌐 Python | 📅 2026-11-29\
+[ArchiveBox](https://github.com/ArchiveBox/ArchiveBox) ⭐ 29,129 | 🐛 153 | 🌐 Python | 📅 2026-12-01\
 ![](https://www.wangbase.com/blogimg/asset/202101/bg2021012002.jpg)\
 一个将网页存档的工具，可以将 HTML、CSS、JS、图片、媒体文件都保存下来，供日后查看。
 
@@ -354,7 +354,7 @@ GitHub 用户主页有一张图，每一天就是一个小格子。你只要在�
 [talk](https://github.com/vasanthv/talk) ⚠️ Archived\
 一个开源的 Web 视频对话软件，把 URL 发给对方，就可以在浏览器进行视频对话，不需要下载和注册。
 
-[hackernews-daily](https://github.com/headllines/hackernews-daily) ⭐ 695 | 🐛 2,314 | 🌐 JavaScript | 📅 2024-01-19\
+[hackernews-daily](https://github.com/headllines/hackernews-daily) ⭐ 696 | 🐛 2,315 | 🌐 JavaScript | 📅 2024-01-19\
 ![](https://www.wangbase.com/blogimg/asset/202009/bg2020090207.jpg)\
 订阅 Hacker News 每日排名最高的10条新闻。具体方法是，通过 GitHub Actions 定时执行脚本，获取帖子，记录到了项目的 issue 里，用户通过 watch GitHub 仓库或者 RSS 订阅。
 
@@ -381,7 +381,7 @@ GitHub 用户主页有一张图，每一天就是一个小格子。你只要在�
 一个免费的、不用注册的在线文件储存服务，最大可以上传 2GB，保存48小时。它会自动生成下载链接，可以分享给其他人。
 
 [WebWormhole](https://webwormhole.io/)\
-一个点对点的文件在线传输工具，利用 Webrtc 在两台电脑之间建立直接连接，代码[开源](https://github.com/saljam/webwormhole) ⭐ 2,105 | 🐛 15 | 🌐 Go | 📅 2025-12-22。
+一个点对点的文件在线传输工具，利用 Webrtc 在两台电脑之间建立直接连接，代码[开源](https://github.com/saljam/webwormhole) ⭐ 2,104 | 🐛 15 | 🌐 Go | 📅 2025-12-22。
 
 [endpoints.dev](https://www.endpoints.dev/)\
 该网站向每个用户提供一个独特的 API 终点（endpoint），用于接受 HTTP 请求。用户发来的所有请求，都可以在该网站实时显示，用于调试和记录。
@@ -402,7 +402,7 @@ GitHub 用户主页有一张图，每一天就是一个小格子。你只要在�
 [Wifi 登录二维码](https://wifi.dev.bdw.to/)\
 一个生成 Wifi 登录二维码的在线工具，手机扫码就可以登录 Wifi。
 
-[monica](https://github.com/monicahq/monica) ⭐ 25,862 | 🐛 353 | 🌐 PHP | 📅 2026-11-29\
+[monica](https://github.com/monicahq/monica) ⭐ 25,873 | 🐛 355 | 🌐 PHP | 📅 2026-11-30\
 ![](https://www.wangbase.com/blogimg/asset/201912/bg2019122111.jpg)\
 一个个人的 CRM（客户关系管理）系统，可以自己架设服务，管理你的所有人际关系。
 
@@ -424,17 +424,17 @@ Chrome 浏览器插件，为选中的文字生成二维码，可以用来为网�
 ![](https://www.wangbase.com/blogimg/asset/201908/bg2019082403.jpg)\
 从 Google Play 将安卓 apk 安装包下载到桌面的工具。
 
-[awesome-qrcode](https://github.com/ruanyf/weekly/issues/795) ⭐ 108,943 | 🐛 10,741 | 📅 2026-11-28\
+[awesome-qrcode](https://github.com/ruanyf/weekly/issues/795) ⭐ 109,016 | 🐛 10,776 | 📅 2026-11-28\
 二维码生成工具，可以生成静态二维码、图像二维码和动画二维码。
 
-[Rough.js](https://github.com/pshihn/rough/) ⭐ 21,520 | 🐛 43 | 🌐 HTML | 📅 2024-07-28\
+[Rough.js](https://github.com/pshihn/rough/) ⭐ 21,531 | 🐛 42 | 🌐 HTML | 📅 2024-07-28\
 ![](https://www.wangbase.com/blogimg/asset/201908/bg2019081911.jpg)\
 生成手绘风格图片的 JS 库。
 
 [DarkDarkGo](https://github.com/Bennington-Distributed-Systems-2017/DarkDarkGo)\
 开源的暗网搜索引擎工具
 
-[TagUI-Python](https://github.com/tebelorg/TagUI-Python) ⭐ 5,503 | 🐛 4 | 🌐 Python | 📅 2026-07-25\
+[TagUI-Python](https://github.com/tebelorg/TagUI-Python) ⭐ 5,500 | 🐛 4 | 🌐 Python | 📅 2026-07-25\
 一个 Python 的自动化模块，可以自己编写脚本，完成浏览器自动化、键盘自动化、鼠标自动化等操作。
 
 [Serveo](https://serveo.net/)\
@@ -454,7 +454,7 @@ Chrome 浏览器插件，为选中的文字生成二维码，可以用来为网�
 [colorSpace](https://color.4ty2.fun/)\
 一个网页工具，可以去除图像里面的用户指定的颜色，对去除背景很有用。
 
-[you-get](https://github.com/soimort/you-get) ⭐ 56,851 | 🐛 382 | 🌐 Python | 📅 2026-11-15\
+[you-get](https://github.com/soimort/you-get) ⭐ 56,844 | 🐛 382 | 🌐 Python | 📅 2026-11-15\
 You-Get 一小小哒命令行程序，提供便利的方式来下载近乎全网的视频。
 
 [Squoosh](https://squoosh.app/)\
@@ -479,7 +479,7 @@ Markdown 文件直接部署成静态网站，不需要编译。
 [全球假日 API](https://www.calendarindex.com/)\
 该数据库覆盖全球180多个国家的公众假期。
 
-[OpenCC](https://github.com/BYVoid/OpenCC) ⭐ 10,133 | 🐛 56 | 🌐 C++ | 📅 2026-11-29\
+[OpenCC](https://github.com/BYVoid/OpenCC) ⭐ 10,135 | 🐛 56 | 🌐 C++ | 📅 2026-11-29\
 中文繁体和简体互相转换的开源工具，C 语言开发的。
 
 [camelot](https://github.com/socialcopsdev/camelot) ⚠️ Archived\
@@ -499,7 +499,7 @@ Markdown 文件直接部署成静态网站，不需要编译。
 ![](https://www.wangbase.com/blogimg/asset/201809/bg2018092122.jpg)\
 直接提供各种 Web 应用的 RSS 供订阅。代码开源，可以自己部署。
 
-[ReLaXed](https://github.com/RelaxedJS/ReLaXed) ⭐ 11,789 | 🐛 52 | 🌐 JavaScript | 📅 2025-09-07\
+[ReLaXed](https://github.com/RelaxedJS/ReLaXed) ⭐ 11,788 | 🐛 52 | 🌐 JavaScript | 📅 2025-09-07\
 一个将 HTML 文件转为 PDF 文件的命令行工具。
 
 ## 设计 <a name="design"></a>
@@ -535,7 +535,7 @@ Airbnb 推出的动画效果库，可以把 Adobe After Effects 制作的动画�
 ![](https://www.wangbase.com/blogimg/asset/201806/bg2018060823.jpg)\
 自动生成背景图片的工具网站，现在提供五种风格，每种都可以定制，看上去赏心悦目。
 
-[Feature Icons](https://github.com/feathericons/feather) ⭐ 26,047 | 🐛 506 | 🌐 JavaScript | 📅 2025-03-11\
+[Feature Icons](https://github.com/feathericons/feather) ⭐ 26,049 | 🐛 506 | 🌐 JavaScript | 📅 2025-03-11\
 一个开源图标库，提供一些简单漂亮的常用图标。
 
 ## 前端 <a name="frontend"></a>
@@ -573,7 +573,7 @@ Airbnb 推出的动画效果库，可以把 Adobe After Effects 制作的动画�
 [PeerJS](https://peerjs.com/)\
 一个简化 WebRTC 的点对点通信的 JS 库。
 
-[jimp](https://github.com/oliver-moran/jimp) ⭐ 14,708 | 🐛 1 | 🌐 TypeScript | 📅 2026-11-27\
+[jimp](https://github.com/oliver-moran/jimp) ⭐ 14,712 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-30\
 一个 Node.js 的图像处理库，为图像加特效。
 
 [send](https://github.com/mozilla/send) ⚠️ Archived\
@@ -590,7 +590,7 @@ ImmortalDB  是一个浏览器 key-value 储存的封装库，把 Cookies、Inde
 ![](https://www.wangbase.com/blogimg/asset/201811/bg2018110923.jpg)\
 gRPC-Web 是一个JavaScript客户端库，使 Web 应用程序能够直接与后端gRPC服务通信，不需要 HTTP 服务器充当中介。这意味着可以构建真正的端到端 gRPC 应用程序体系结构。
 
-[arwes](https://github.com/arwesjs/arwes) ⭐ 7,580 | 🐛 16 | 🌐 TypeScript | 📅 2026-07-05\
+[arwes](https://github.com/arwesjs/arwes) ⭐ 7,579 | 🐛 25 | 🌐 TypeScript | 📅 2026-07-05\
 ![](https://www.wangbase.com/blogimg/asset/201811/bg2018110921.jpg)\
 一个质量不错的科幻风格 React UI 组件库。
 
@@ -609,13 +609,13 @@ Chrome 插件，可以将用户在浏览器里面的操作，自动生成对应�
 ![](https://www.wangbase.com/blogimg/asset/201806/bg2018061427.jpg)\
 一个有手绘效果的网页组件库。但是，真正特别之处在于它的底层是 Web components，让我们看到了除了React/Vue之外，还有其他的路。
 
-[JavaScript 算法与数据结构](https://github.com/trekhleb/javascript-algorithms/blob/master/README.zh-CN.md) ⭐ 196,770 | 🐛 445 | 🌐 JavaScript | 📅 2026-07-26\
+[JavaScript 算法与数据结构](https://github.com/trekhleb/javascript-algorithms/blob/master/README.zh-CN.md) ⭐ 196,775 | 🐛 445 | 🌐 JavaScript | 📅 2026-07-26\
 这个仓库收集了30多种算法的 JavaScript 实现。
 
 [tlsh-js](https://github.com/idealista/tlsh-js) ⭐ 160 | 🐛 6 | 🌐 JavaScript | 📅 2021-05-09\
 一个生成字符串哈希的 JavaScript 库。它的特点是，字符串越相似，或者重复同样的模式，生成的哈希也越相似，可以用来计算两个字符串的相似程度。
 
-[css-protips](https://github.com/AllThingsSmitty/css-protips/tree/master/translations/zh-CN) ⭐ 30,309 | 🐛 1 | 📅 2026-09-23\
+[css-protips](https://github.com/AllThingsSmitty/css-protips/tree/master/translations/zh-CN) ⭐ 30,308 | 🐛 1 | 📅 2026-09-23\
 一个收集 CSS 使用技巧的库。
 
 [img-2](https://github.com/RevillWeb/img-2) ⭐ 1,878 | 🐛 7 | 🌐 HTML | 📅 2018-05-22\
@@ -626,7 +626,7 @@ React Native 可以写桌面应用了，不必使用 Electron 了。有人写了
 
 ## 后端 <a name="backend"></a>
 
-[script-httpd](https://github.com/beefsack/script-httpd/) ⭐ 962 | 🐛 0 | 🌐 Go | 📅 2020-09-27\
+[script-httpd](https://github.com/beefsack/script-httpd/) ⭐ 961 | 🐛 0 | 🌐 Go | 📅 2020-09-27\
 这个程序可以将任何的命令行程序，变成网络服务。它提供一个网络接口，收到 HTTP 请求后，启动容器环境执行命令行程序，然后返回结果。
 
 [NGINX Config](https://www.digitalocean.com/community/tools/nginx)\
@@ -638,7 +638,7 @@ Nginx 的图形配置界面，点几下鼠标，自动生成配置文件，可�
 [SimpleCTO  screenshot](https://github.com/simplecto/screenshots) ⚠️ Archived\
 一个在线生成网站截图的工具，用户提交 URL，就能下载网页截图，代码开源。
 
-[bigbluebutton](https://github.com/bigbluebutton/bigbluebutton) ⭐ 9,295 | 🐛 924 | 🌐 TypeScript | 📅 2026-11-29\
+[bigbluebutton](https://github.com/bigbluebutton/bigbluebutton) ⭐ 9,295 | 🐛 927 | 🌐 TypeScript | 📅 2026-11-30\
 ![](https://www.wangbase.com/blogimg/asset/202003/bg2020031804.jpg)\
 开源的远程教育软件，也可用作视频会议。
 
@@ -652,11 +652,11 @@ Nginx 的图形配置界面，点几下鼠标，自动生成配置文件，可�
 [snapdrop](https://github.com/RobinLinus/snapdrop) ⭐ 48 | 🐛 0 | 🌐 JavaScript | 📅 2026-09-15\
 一个开源的文件分享服务，使用 WebRTC 协议进行点对点传输。
 
-[tesseract.js](https://github.com/naptha/tesseract.js) ⭐ 38,869 | 🐛 67 | 🌐 JavaScript | 📅 2026-05-17\
+[tesseract.js](https://github.com/naptha/tesseract.js) ⭐ 38,880 | 🐛 67 | 🌐 JavaScript | 📅 2026-05-17\
 ![](https://www.wangbase.com/blogimg/asset/201906/bg2019062823.jpg)\
 一个可以完成 62 种语言 OCR （光学识别）的 JS 库。
 
-[如何使用 GitHub issue 作为博客后端？](https://github.com/ruanyf/weekly/issues/585) ⭐ 108,943 | 🐛 10,741 | 📅 2026-11-28\
+[如何使用 GitHub issue 作为博客后端？](https://github.com/ruanyf/weekly/issues/585) ⭐ 109,016 | 🐛 10,776 | 📅 2026-11-28\
 你可以使用 GitHub issue 写博客，然后依靠 API 通过 Circle-CI 构建出网站。
 
 [Dork-Admin](https://github.com/No-Github/Dork-Admin) ⚠️ Archived\
@@ -666,7 +666,7 @@ Nginx 的图形配置界面，点几下鼠标，自动生成配置文件，可�
 ![](https://www.wangbase.com/blogimg/asset/201902/bg2019021520.jpg)\
 Tox 是一个开源的实时通信协议，不需要中央服务器，提供多种跨平台的客户端。
 
-[webtty](https://github.com/maxmcd/webtty) ⭐ 2,812 | 🐛 18 | 🌐 Go | 📅 2024-12-11\
+[webtty](https://github.com/maxmcd/webtty) ⭐ 2,811 | 🐛 18 | 🌐 Go | 📅 2024-12-11\
 一个使用 WebRTC 协议分享命令行对话的工具，特点就是点对点的分享，不需要中间代理，而且可以在浏览器之中使用。
 
 [树莓派如何搭建 NAS](https://opensource.com/article/18/7/network-attached-storage-Raspberry-Pi)\
@@ -681,7 +681,7 @@ Python 语言写的短网址服务，前后端代码都包括。
 [最简单的反向代理服务器](https://hackernoon.com/writing-a-reverse-proxy-in-just-one-line-with-go-c1edfa78c84b)\
 本文介绍如何用 Go 语言实现一个最简单的反向代理服务器。
 
-[Night-Reading-Go](https://github.com/developer-learning/night-reading-go) ⭐ 12,275 | 🐛 9 | 🌐 Go | 📅 2026-09-15\
+[Night-Reading-Go](https://github.com/developer-learning/night-reading-go) ⭐ 12,274 | 🐛 9 | 🌐 Go | 📅 2026-09-15\
 由 Go 夜读 SIG 成员维护，并通过 zoom 在线直播的方式分享 Go 相关的技术话题，每天大家在微信/Slack 上及时沟通交流编程技术话题。
 
 [Jib](https://jaxenter.com/jib-java-containerization-146647.html)\
@@ -690,7 +690,7 @@ Python 语言写的短网址服务，前后端代码都包括。
 [Gitea](https://gitea.io/en-us/)\
 类似于 GitHub 和 GitLab 的开源项目，用于个人架设 Git 代码托管服务，使用 Go 语言实现。
 
-[bat](https://github.com/sharkdp/bat) ⭐ 61,611 | 🐛 564 | 🌐 Rust | 📅 2026-11-29\
+[bat](https://github.com/sharkdp/bat) ⭐ 61,642 | 🐛 566 | 🌐 Rust | 📅 2026-11-30\
 ![](https://camo.githubusercontent.com/67e44f4a68150325f74b3a46820b7473ff7b91a6/68747470733a2f2f692e696d6775722e636f6d2f326c53573452452e706e67)\
 命令行的 cat 命令用来显示文件的内容，bat 命令完全跟 cat 一致，只有一个地方不一样，就是现在的内容会带有行号和代码高亮。
 
@@ -708,7 +708,7 @@ Python 语言写的短网址服务，前后端代码都包括。
 [GitTorrent](https://blog.printf.net/articles/2015/05/29/announcing-gittorrent-a-decentralized-github/)\
 一个采用 BitTorrent 协议的 GitHub 替代品，真正做到了无中心。虽然这个项目很久没有更新了，但是可以阅读上面的文章，了解它的原理。
 
-[IPFS 教程](https://github.com/miaoski/ipfs-tutorial) ⭐ 495 | 🐛 1 | 🌐 JavaScript | 📅 2018-09-21\
+[IPFS 教程](https://github.com/miaoski/ipfs-tutorial) ⭐ 494 | 🐛 1 | 🌐 JavaScript | 📅 2018-09-21\
 ![](https://www.wangbase.com/blogimg/asset/201806/bg2018062911.jpg)\
 如果你想把一个文件放到网上，从此任何人无法删除和屏蔽，别人只要想看就能看到，你可以使用 IPFS。
 
@@ -716,7 +716,7 @@ Python 语言写的短网址服务，前后端代码都包括。
 
 ## 人工智能 <a name="AI"></a>
 
-[video-object-removal](https://github.com/zllrunning/video-object-removal) ⭐ 2,709 | 🐛 34 | 🌐 Python | 📅 2019-09-27\
+[video-object-removal](https://github.com/zllrunning/video-object-removal) ⭐ 2,707 | 🐛 34 | 🌐 Python | 📅 2019-09-27\
 ![](https://www.wangbase.com/blogimg/asset/201907/bg2019071804.jpg)\
 这个工具使用机器学习算法，去除视频里面的运动物体。
 
@@ -728,7 +728,7 @@ Python 语言写的短网址服务，前后端代码都包括。
 ![](https://www.wangbase.com/blogimg/asset/201901/bg2019011817.jpg)\
 一个波兰团队做了非常好玩的工具，可以把视频自动转成漫画，上图是他们提供的 demo，效果很棒。
 
-[CycleGAN](https://github.com/junyanz/CycleGAN) ⭐ 12,881 | 🐛 59 | 🌐 Lua | 📅 2023-09-12\
+[CycleGAN](https://github.com/junyanz/CycleGAN) ⭐ 12,882 | 🐛 59 | 🌐 Lua | 📅 2023-09-12\
 ![](https://www.wangbase.com/blogimg/asset/201812/bg2018121424.jpg)\
 图像处理软件，可以把马变成斑马、苹果变成橙子。
 
@@ -739,7 +739,7 @@ Python 语言写的短网址服务，前后端代码都包括。
 [ml5.js](https://ml5js.org/)\
 一个基于 TensorFlow\.js 的机器学习封装库，提供方便易用的 API，可以用于图像分类和视频分类等常见用途。
 
-[TensorFlow-Course](https://github.com/open-source-for-science/TensorFlow-Course) ⭐ 16,247 | 🐛 2 | 🌐 Jupyter Notebook | 📅 2022-11-28\
+[TensorFlow-Course](https://github.com/open-source-for-science/TensorFlow-Course) ⭐ 16,246 | 🐛 2 | 🌐 Jupyter Notebook | 📅 2022-11-28\
 针对新手的 TensorFlow 教程。
 
 [lip-reading-deeplearning](https://github.com/astorfi/lip-reading-deeplearning) ⭐ 1,907 | 🐛 7 | 🌐 Python | 📅 2022-11-07\
@@ -817,7 +817,7 @@ WebRTC 是浏览器点对点通信的 API，这个仓库给出了各种使用示
 [WebAssembly 现状与实战](https://www.ibm.com/developerworks/cn/web/wa-lo-webassembly-status-and-reality/index.html)\
 WebAssembly 并不是一门编程语言，而是一份字节码标准，需要用高级编程语言编译出字节码放到 WebAssembly 虚拟机中才能运行， 浏览器厂商需要做的就是根据 WebAssembly 规范实现虚拟机。本文重点介绍如何使用 AssemblyScript 来编写 WebAssembly。
 
-[Python - 100天从新手到大师](https://github.com/jackfrued/Python-100-Days) ⭐ 188,056 | 🐛 722 | 🌐 Jupyter Notebook | 📅 2026-07-29\
+[Python - 100天从新手到大师](https://github.com/jackfrued/Python-100-Days) ⭐ 188,087 | 🐛 722 | 🌐 Jupyter Notebook | 📅 2026-07-29\
 一本针对初学者的 Python 教程。
 
 [前端人工智能？TensorFlow.js 学会游戏通关](https://zhuanlan.zhihu.com/p/35451395)\
@@ -826,7 +826,7 @@ WebAssembly 并不是一门编程语言，而是一份字节码标准，需要�
 [只有 13 台 DNS 根域名服务器原因](https://jaminzhang.github.io/dns/The-Reason-of-There-Is-Only-13-DNS-Root-Servers/)\
 我们经常听到 DNS 根域名服务有 13 台，那么是为什么呢？ 今天我们来深入了解下。
 
-[互联网公司技术架构](https://github.com/davideuler/architecture.of.internet-product) ⭐ 20,779 | 🐛 10 | 🌐 HTML | 📅 2024-02-17\
+[互联网公司技术架构](https://github.com/davideuler/architecture.of.internet-product) ⭐ 20,777 | 🐛 10 | 🌐 HTML | 📅 2024-02-17\
 作者收集的国内各大互联网公司技术架构的资料。
 
 [《React in patterns》](https://sangka.github.io/react-in-patterns-cn/)\
@@ -859,7 +859,7 @@ GitHub 有一个官方仓库，收录政府的来函，要求取缔某些内容�
 
 [bruno simon](https://bruno-simon.com/)\
 ![](https://www.wangbase.com/blogimg/asset/201910/bg2019102604.jpg)\
-这是很久以来，我见过的最酷主页，整个页面都是 3D 的。[页面源码](https://github.com/brunosimon/folio-2019) ⭐ 4,742 | 🐛 40 | 🌐 JavaScript | 📅 2024-05-25是开源的。
+这是很久以来，我见过的最酷主页，整个页面都是 3D 的。[页面源码](https://github.com/brunosimon/folio-2019) ⭐ 4,743 | 🐛 40 | 🌐 JavaScript | 📅 2024-05-25是开源的。
 
 [法信](http://www.faxin.cn/keyword/index.aspx)\
 一个法律仓库，可以在线搜索国内的各种法律。
@@ -901,4 +901,4 @@ Chrome 浏览器的插件，在新标签页展示中国传统色的层叠波浪�
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
